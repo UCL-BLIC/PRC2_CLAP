@@ -5,7 +5,7 @@ This repository contains the code used for the CLAP data analysis described in H
 
 Fastq files were processed using the [CLAPAnalysis_sge pipeline](https://github.com/lconde-ucl/CLAPAnalysis_sge), as described there. The pipeline uses Bowtie2 and STAR indexes for human (hg38), mouse (mm10), or mixed human–mouse genome, which were generated as follows: 
 
-### Bowtie2 repeat indexe
+### Bowtie2 repeat index
 
 The repeat index was generated using the human and mouse small RNA FASTA files provided by the [nf-core clipseq](https://nf-co.re/clipseq/1.0.0/) pipeline. The files were downloaded and combined to generate a mixed human–mouse FASTA file. The Bowtie2 index was then generated separately for the mixed reference:
 
